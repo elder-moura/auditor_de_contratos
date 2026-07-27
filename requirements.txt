@@ -1,0 +1,6 @@
+langchain-groq
+pydantic
+duckduckgo-search
+ddgs
+streamlit
+pypdf
