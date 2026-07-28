@@ -1,4 +1,4 @@
-# 📄 AI Contract Compliance Auditor
+# 📄 Auditor de Conformidade de Contratos com IA
 
 Um assistente inteligente e de alta performance desenvolvido para automatizar a análise e auditoria de contratos legais, identificando cláusulas abusivas, riscos financeiros, inconformidades regulatórias e termos críticos de forma estruturada.
 
