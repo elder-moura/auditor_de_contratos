@@ -86,11 +86,17 @@ streamlit run app.py
 auditor_de_contratos/
 │
 ├── app.py              # Interface principal em Streamlit
+
 ├── schemas.py          # Modelos de dados Pydantic para saída estruturada
+
 ├── chain.py            # Pipelines e integração com a API Groq via LangChain
+
 ├── .gitignore          # Proteção para dados sensíveis e cache
+
 ├── .env.example        # Modelo de variáveis de ambiente
+
 ├── requirements.txt    # Dependências do projeto
+
 └── README.md           # Documentação do repositório
 
 👨‍💻 Autor
