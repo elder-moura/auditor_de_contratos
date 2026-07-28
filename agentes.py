@@ -1,12 +1,12 @@
 import os
 from langchain_groq import ChatGroq
 from pydantic_core import ValidationError
-from modelagem import RelatorioAuditoria  # Certifique-se de que o nome do seu arquivo de schemas é modelagem.py
+from modelagem import RelatorioAuditoria  
 
 # 1. Inicializa o modelo da Groq usando o Llama 3.3 (que é excelente para lógica jurídica)
 llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0.1)
 
-# 2. Configura a saída estruturada com o Pydantic da mesma forma!
+# 2. Configura a saída estruturada com o Pydantic 
 auditor_estruturado = llm.with_structured_output(RelatorioAuditoria)
 
 def analisar_contrato(texto_contrato: str) -> RelatorioAuditoria:
